@@ -1,78 +1,47 @@
-<h1 align="left">Hey 👋 What's up?</h1>
-<h4>
-  Perdi mi aterior cuenta de [Github](https://github.com/TomasTissera)
-</h4>
-<h4>
-  I lost my previous [Github](https://github.com/TomasTissera) account
-</h4>
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Animated chat: I'm Tomás, a full-stack dev from Córdoba, Argentina. I work on Sherpa, an AI and WhatsApp CRM for insurance brokers.">
+</picture>
+</p>
 
+<p align="center">
+  <a href="https://tomas-tissera.netlify.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/tom%C3%A1s-tissera-340b471a8/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:tomas.tissera.trabajo@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+  <a href="https://sherpa.wtf"><b>Sherpa</b></a>
+</p>
 
-###
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="TypeScript, React, Next.js, Node.js, Express, MongoDB, Redis, Python, Django, Playwright, LangChain, AWS, Firebase, Tailwind">
+</picture>
 
-<p align="left">Hola me llamo Tomás , soy Técnico en Programación egresado del "Instituto Técnico Salesiano Villada" actualmente estudiante de Ing. en sistemas.</p>
+## Things I've built
 
-###
+<p align="center">
+  <a href="https://github.com/tomas-tissera/GestorComandas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-comandas-dark.svg"><img src="assets/card-comandas-light.svg" width="262" alt="GestorComandas: restaurant orders in real time, from the table to the kitchen"></picture></a>
+  <a href="https://github.com/tomas-tissera/Gestor-Presupuestos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-presupuestos-dark.svg"><img src="assets/card-presupuestos-light.svg" width="262" alt="Gestor-Presupuestos: quotes with automatic totals, exported to PDF or Word"></picture></a>
+  <a href="https://github.com/tomas-tissera/Gestor-Stock"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-stock-dark.svg"><img src="assets/card-stock-light.svg" width="262" alt="Gestor-Stock: products, sales and customers, with roles for each employee"></picture></a>
+</p>
 
-<p align="left">Hello my name is Tomás, I am a Programming Technician graduated from the "Instituto Técnico Salesiano Villada" currently a student of Eng. in systems.</p>
+## My year, as a game of Breakout
 
-###
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/breakout-dark.svg">
+  <img src="assets/breakout-light.svg" width="100%" alt="A ball breaking the squares of my GitHub contribution calendar">
+</picture>
 
-<h2 align="left">👉About me</h2>
+<sub>Those are my real contributions, redrawn every week by <a href="scripts/breakout.mjs">this script</a>.</sub>
 
-###
+<details>
+<summary><b>Leer en español</b></summary>
+<br>
 
-<p align="left">Algunas de mis habilidades son:<br>✓ Python<br>✓ MySQL<br>✓ GitHub<br>✓ Metodologías ágiles(Scrum)<br>✓ JavaScript<br>✓ React<br>(entre otras)</p>
+Soy Tomás, desarrollador full-stack de Córdoba, Argentina. Trabajo en [Sherpa](https://sherpa.wtf), un CRM con IA y WhatsApp para productores de seguros. Soy técnico en programación (Instituto Técnico Salesiano Villada) y estudio Ingeniería en Sistemas de Información en la UTN Córdoba.
 
-###
+</details>
 
-<p align="left">Some of my skills are:<br>✓ Python<br>✓ MySQL<br>✓ GitHub<br>✓ Agile Methodologies(Scrum)<br>✓ JavaScript<br>✓ React<br>(among others)</p>
-
-###
-
-<h2 align="left">👉I code with</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=django" height="40" alt="django logo"  />
-</div>
-
-###
-
-<h2 align="left">👉Contact details</h2>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/tom%C3%A1s-tissera-340b471a8/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="tomas.tissera.trabajo@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-</div>
-
-###
-
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/tomas-tissera/tomas-tissera/output/snake.svg" alt="Snake animation" />
-
-###
+<sub>Earlier work lives on my previous account, <a href="https://github.com/TomasTissera">@TomasTissera</a>.</sub>
